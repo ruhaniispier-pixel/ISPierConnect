@@ -421,10 +421,29 @@ function App() {
           borderRadius: 18,
           boxShadow: "0 10px 40px rgba(0,0,0,0.08)"
         }}>
-          <div style={{ textAlign: "center", marginBottom: 28 }}>
+
+          {/* LOGIN PAGE LOGO */}
+          <div style={{
+            textAlign: "center",
+            marginBottom: 28
+          }}>
+            <img
+              src="/ispier-logo.jpg"
+              alt="ISPier Logo"
+              style={{
+                width: 75,
+                height: 75,
+                objectFit: "contain",
+                borderRadius: 12,
+                display: "block",
+                margin: "0 auto 12px"
+              }}
+            />
+
             <h1 style={{ color: "#2878F0", marginBottom: 5 }}>
               ISPier Connect
             </h1>
+
             <p style={{ color: "#777", fontSize: 13 }}>
               TEAM WORKSPACE
             </p>
@@ -468,6 +487,7 @@ function App() {
 
             <div style={{ marginBottom: 20 }}>
               <label>Password</label>
+
               <div style={{ position: "relative" }}>
                 <input
                   style={{ ...authInputStyle, paddingRight: "65px" }}
@@ -569,12 +589,22 @@ function App() {
   return (
     <div className={dark ? "app dark" : "app"}>
       <aside className="sidebar">
+
+        {/* SIDEBAR BRAND LOGO */}
         <div className="brand">
           <img
             src="/ispier-logo.jpg"
             alt="ISPier Logo"
             className="brand-logo"
+            style={{
+              width: 65,
+              height: 55,
+              objectFit: "contain",
+              display: "block",
+              flexShrink: 0
+            }}
           />
+
           <div>
             <h2>ISPier <span>Connect</span></h2>
             <p>TEAM WORKSPACE</p>
@@ -594,6 +624,7 @@ function App() {
 
         <div className="section-heading">
           <span>DIRECT MESSAGES</span>
+
           <button
             onClick={loadMembers}
             title="Refresh employees"
@@ -610,6 +641,7 @@ function App() {
 
         <div className="search-box">
           <span>⌕</span>
+
           <input
             placeholder="Search members..."
             value={search}
@@ -688,6 +720,7 @@ function App() {
           <div className="topbar-left">
             <span className="topbar-label">MESSAGES</span>
             <span className="topbar-divider">/</span>
+
             <strong>
               {activeChat === "group"
                 ? "Team Group Chat"
@@ -696,7 +729,9 @@ function App() {
           </div>
 
           <div className="topbar-actions">
-            <button className="icon-button" title="Search">⌕</button>
+            <button className="icon-button" title="Search">
+              ⌕
+            </button>
 
             <button
               className="icon-button theme-button"
@@ -727,6 +762,7 @@ function App() {
                     ? "ISPier Team"
                     : currentMember?.name || "Employee"}
                 </h2>
+
                 <p>
                   {activeChat === "group"
                     ? "Team conversations"
@@ -790,7 +826,9 @@ function App() {
                 placeholder="Write a message..."
               />
 
-              <button type="button" className="emoji-button">☺</button>
+              <button type="button" className="emoji-button">
+                ☺
+              </button>
 
               <button
                 type="submit"
